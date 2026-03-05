@@ -1,0 +1,222 @@
+[
+  {
+    "customer_id": "CUST001",
+    "first_name": "Budi",
+    "last_name": "Santoso",
+    "email": "budi.santoso@email.com",
+    "phone": "+6281234567890",
+    "address": "Jl. Sudirman No. 1, Jakarta Pusat",
+    "date_of_birth": "1990-05-15",
+    "account_balance": 5000000.00,
+    "created_at": "2024-01-10T08:00:00"
+  },
+  {
+    "customer_id": "CUST002",
+    "first_name": "Sari",
+    "last_name": "Dewi",
+    "email": "sari.dewi@email.com",
+    "phone": "+6282345678901",
+    "address": "Jl. Thamrin No. 5, Jakarta Pusat",
+    "date_of_birth": "1985-08-22",
+    "account_balance": 12500000.00,
+    "created_at": "2024-01-11T09:30:00"
+  },
+  {
+    "customer_id": "CUST003",
+    "first_name": "Ahmad",
+    "last_name": "Fauzi",
+    "email": "ahmad.fauzi@email.com",
+    "phone": "+6283456789012",
+    "address": "Jl. Gatot Subroto No. 10, Jakarta Selatan",
+    "date_of_birth": "1992-03-10",
+    "account_balance": 7800000.00,
+    "created_at": "2024-01-12T10:15:00"
+  },
+  {
+    "customer_id": "CUST004",
+    "first_name": "Rina",
+    "last_name": "Wijaya",
+    "email": "rina.wijaya@email.com",
+    "phone": "+6284567890123",
+    "address": "Jl. Kebon Jeruk No. 3, Jakarta Barat",
+    "date_of_birth": "1988-11-30",
+    "account_balance": 3200000.00,
+    "created_at": "2024-01-13T11:00:00"
+  },
+  {
+    "customer_id": "CUST005",
+    "first_name": "Dian",
+    "last_name": "Pratama",
+    "email": "dian.pratama@email.com",
+    "phone": "+6285678901234",
+    "address": "Jl. Mangga Dua No. 7, Jakarta Utara",
+    "date_of_birth": "1995-07-04",
+    "account_balance": 9100000.00,
+    "created_at": "2024-01-14T12:30:00"
+  },
+  {
+    "customer_id": "CUST006",
+    "first_name": "Hendra",
+    "last_name": "Kusuma",
+    "email": "hendra.kusuma@email.com",
+    "phone": "+6286789012345",
+    "address": "Jl. Pemuda No. 15, Surabaya",
+    "date_of_birth": "1983-02-18",
+    "account_balance": 22000000.00,
+    "created_at": "2024-01-15T08:45:00"
+  },
+  {
+    "customer_id": "CUST007",
+    "first_name": "Lestari",
+    "last_name": "Ningrum",
+    "email": "lestari.ningrum@email.com",
+    "phone": "+6287890123456",
+    "address": "Jl. Malioboro No. 20, Yogyakarta",
+    "date_of_birth": "1991-09-25",
+    "account_balance": 4750000.00,
+    "created_at": "2024-01-16T09:00:00"
+  },
+  {
+    "customer_id": "CUST008",
+    "first_name": "Rizki",
+    "last_name": "Hakim",
+    "email": "rizki.hakim@email.com",
+    "phone": "+6288901234567",
+    "address": "Jl. Asia Afrika No. 8, Bandung",
+    "date_of_birth": "1997-12-01",
+    "account_balance": 1500000.00,
+    "created_at": "2024-01-17T10:30:00"
+  },
+  {
+    "customer_id": "CUST009",
+    "first_name": "Fitri",
+    "last_name": "Rahayu",
+    "email": "fitri.rahayu@email.com",
+    "phone": "+6289012345678",
+    "address": "Jl. Diponegoro No. 12, Semarang",
+    "date_of_birth": "1986-04-14",
+    "account_balance": 18000000.00,
+    "created_at": "2024-01-18T11:15:00"
+  },
+  {
+    "customer_id": "CUST010",
+    "first_name": "Agus",
+    "last_name": "Setiawan",
+    "email": "agus.setiawan@email.com",
+    "phone": "+6281098765432",
+    "address": "Jl. Imam Bonjol No. 4, Medan",
+    "date_of_birth": "1980-06-20",
+    "account_balance": 35000000.00,
+    "created_at": "2024-01-19T13:00:00"
+  },
+  {
+    "customer_id": "CUST011",
+    "first_name": "Nurul",
+    "last_name": "Hidayah",
+    "email": "nurul.hidayah@email.com",
+    "phone": "+6282109876543",
+    "address": "Jl. Sultan Hasanuddin No. 6, Makassar",
+    "date_of_birth": "1993-10-08",
+    "account_balance": 6300000.00,
+    "created_at": "2024-01-20T14:00:00"
+  },
+  {
+    "customer_id": "CUST012",
+    "first_name": "Wahyu",
+    "last_name": "Purnomo",
+    "email": "wahyu.purnomo@email.com",
+    "phone": "+6283210987654",
+    "address": "Jl. Gajah Mada No. 9, Denpasar",
+    "date_of_birth": "1989-01-17",
+    "account_balance": 11200000.00,
+    "created_at": "2024-01-21T08:30:00"
+  },
+  {
+    "customer_id": "CUST013",
+    "first_name": "Indah",
+    "last_name": "Permata",
+    "email": "indah.permata@email.com",
+    "phone": "+6284321098765",
+    "address": "Jl. Ahmad Yani No. 11, Palembang",
+    "date_of_birth": "1994-03-29",
+    "account_balance": 8900000.00,
+    "created_at": "2024-01-22T09:45:00"
+  },
+  {
+    "customer_id": "CUST014",
+    "first_name": "Bambang",
+    "last_name": "Suryadi",
+    "email": "bambang.suryadi@email.com",
+    "phone": "+6285432109876",
+    "address": "Jl. Veteran No. 2, Malang",
+    "date_of_birth": "1978-07-11",
+    "account_balance": 45000000.00,
+    "created_at": "2024-01-23T10:00:00"
+  },
+  {
+    "customer_id": "CUST015",
+    "first_name": "Mega",
+    "last_name": "Lestari",
+    "email": "mega.lestari@email.com",
+    "phone": "+6286543210987",
+    "address": "Jl. Pahlawan No. 18, Surakarta",
+    "date_of_birth": "1996-05-05",
+    "account_balance": 2100000.00,
+    "created_at": "2024-01-24T11:30:00"
+  },
+  {
+    "customer_id": "CUST016",
+    "first_name": "Fajar",
+    "last_name": "Nugroho",
+    "email": "fajar.nugroho@email.com",
+    "phone": "+6287654321098",
+    "address": "Jl. Raya Bogor No. 25, Bogor",
+    "date_of_birth": "1987-09-13",
+    "account_balance": 16500000.00,
+    "created_at": "2024-01-25T12:00:00"
+  },
+  {
+    "customer_id": "CUST017",
+    "first_name": "Yuli",
+    "last_name": "Astuti",
+    "email": "yuli.astuti@email.com",
+    "phone": "+6288765432109",
+    "address": "Jl. Raya Darmo No. 33, Surabaya",
+    "date_of_birth": "1990-11-22",
+    "account_balance": 7200000.00,
+    "created_at": "2024-01-26T13:15:00"
+  },
+  {
+    "customer_id": "CUST018",
+    "first_name": "Dody",
+    "last_name": "Firmansyah",
+    "email": "dody.firmansyah@email.com",
+    "phone": "+6289876543210",
+    "address": "Jl. Braga No. 14, Bandung",
+    "date_of_birth": "1982-04-06",
+    "account_balance": 28000000.00,
+    "created_at": "2024-01-27T14:30:00"
+  },
+  {
+    "customer_id": "CUST019",
+    "first_name": "Putri",
+    "last_name": "Anggraini",
+    "email": "putri.anggraini@email.com",
+    "phone": "+6281987654321",
+    "address": "Jl. Sudirman No. 45, Pekanbaru",
+    "date_of_birth": "1998-08-19",
+    "account_balance": 3800000.00,
+    "created_at": "2024-01-28T08:00:00"
+  },
+  {
+    "customer_id": "CUST020",
+    "first_name": "Eko",
+    "last_name": "Wahyudi",
+    "email": "eko.wahyudi@email.com",
+    "phone": "+6282876543210",
+    "address": "Jl. Gajah Mada No. 7, Pontianak",
+    "date_of_birth": "1984-12-31",
+    "account_balance": 19700000.00,
+    "created_at": "2024-01-29T09:30:00"
+  }
+]
