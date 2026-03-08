@@ -8,7 +8,7 @@ Base.metadata.create_all(bind=engine)
 
 app = FastAPI()
 
-@app.get("api/health")
+@app.get("/api/health")
 def health_check():
     return {"status": "ok"}
 
@@ -17,15 +17,15 @@ def ingest_customers(db: Session = Depends(get_db)):
     try:
         customers_data = fetch_all_customers()
         count = upsert_customers(db, customers_data)
-        return {"message": f"Successfully ingested {count} customers."}
+        return {"status": "success", "records_processed": count}
     except Exception as e:
         raise HTTPException(status_code=500, detail=str(e))
     
 @app.get("/api/customers")
-def get_customers(page: int = 1, per_page: int = 10, db: Session = Depends(get_db)):
-    offset = (page - 1) * per_page
+def get_customers(page: int = 1, limit: int = 10, db: Session = Depends(get_db)):
+    offset = (page - 1) * limit
     total_customers = db.query(Customer).count()
-    customers = db.query(Customer).offset(offset).limit(per_page).all()
+    customers = db.query(Customer).offset(offset).limit(limit).all()
 
     return {
         "data": [
@@ -42,7 +42,7 @@ def get_customers(page: int = 1, per_page: int = 10, db: Session = Depends(get_d
             } for cust in customers
         ],
         "page": page,
-        "per_page": per_page,
+        "limit": limit,
         "total": total_customers
     }
 

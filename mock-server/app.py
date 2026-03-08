@@ -18,15 +18,15 @@ def get_customers():
     customers = load_customers()
 
     page = int(request.args.get('page', 1))
-    per_page = int(request.args.get('per_page', 10))
+    limit = int(request.args.get('limit', 10))
 
-    start = (page - 1) * per_page
-    end = start + per_page
+    start = (page - 1) * limit
+    end = start + limit
     paginated_customers = customers[start:end]
 
     return jsonify({
         "page": page,
-        "per_page": per_page,
+        "per_page": limit,
         "total": len(customers),
         "data": paginated_customers
     }), 200
