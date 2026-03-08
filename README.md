@@ -107,7 +107,7 @@ curl -X POST http://localhost:8000/api/ingest
 Expected response:
 
 ```json
-{ "status": "success", "records_processed": 22 }
+{"message":"Successfully ingested 20 customers."}
 ```
 
 ### Get customers from FastAPI (after ingesting)
